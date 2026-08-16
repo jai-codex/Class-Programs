@@ -1,0 +1,15 @@
+def show_menu():
+
+    print("\n---- BANK MANAGEMENT SYSTEM ----")
+    print("1. Create Account")
+    print("2. Show All Accounts")
+    print("3. Search Account")
+    print("4. Deposit Money")
+    print("5. Withdraw Money")
+    print("6. Transaction History")
+    print("7. Delete Account")
+    print("8. Save Accounts")
+    print("9. Load Accounts")
+    print("10. Block Account")
+    print("11. Activate Account")
+    print("12. Exit")

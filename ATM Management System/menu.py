@@ -1,0 +1,16 @@
+def show_menu():
+
+    print("------ MENU ------")
+    print("1. Create Account")
+    print("2. Show All Accounts")
+    print("3. Search Account")
+    print("4. Deposit")
+    print("5. Withdraw")
+    print("6. Transfer Money")
+    print("7. Change Pin")
+    print("8. Check Balance")
+    print("9. Statistics")
+    print("10. Save Accounts")
+    print("11. Load Accounts")
+    print("12. Exit")
+    print("-------------------")
